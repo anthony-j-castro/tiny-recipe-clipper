@@ -27,7 +27,7 @@
     "react-aria": "3.54.0",
     "react-aria-components": "1.23.0",
     "react-dom": "19.3.1",
-    "uuid": "14.0.2"
+    "uuid": "14.0.3"
   },
   "devDependencies": {
     "@anthony-j-castro/eslint-config": "github:anthony-j-castro/eslint-config#v4.2.2",
